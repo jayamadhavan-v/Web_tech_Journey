@@ -7,12 +7,12 @@
 
 **why it is called mark up language ?**
 
-* html is not programming language because here we are ot writing any logics.
+* html is not programming language because here we are not writing any logics.
 * here we are creating structure of the web pages .
 
 **what is the Hyber text ?**
 
-* any text that content link of the any other web pages is called as hyber text .
+* any text that contains link of the any other web pages is called as hyper text .
 
 **structure of html**
 ````html
@@ -40,7 +40,7 @@
 * This tag is used to provide the information about the document .
 
 ## `<title>` tag 
-* it is used to provide the name of the document or page in the page .
+* it is used to provide the name of the document or page for  the webpage .
 * In broswer ,this name will be displayed in the tub .
 
 ````html
@@ -49,7 +49,7 @@
 ````
 
 ## `<meta>` tag  
-* this is used to provide the some addtional information like which character set we are writing the code (or) which size device can display code .
+* this is used to provide the some additional information like which character_set we are writing the code (or) which size device can display code .
 
 ## `<body>` tag 
 * this tag is used to display all the tag contain on ui .
@@ -91,7 +91,7 @@
 input , meta ,br, img,etc..
 
 ## formating tags 
-* these tags are used to change he formatt or apprences of the text .
+* these tags are used to change the format or appearances of the text .
 
 ## `<b>` tag 
 * this is used to make the text bold .
@@ -99,7 +99,7 @@ input , meta ,br, img,etc..
  
 ## `<strong>` tag 
 * this tag is used to make the text bold .
-* this tag is haivng the higher priority in the broswer compare to the `<b>` tag .
+* this tag is having the higher priority in the browser compare to the `<b>` tag .
   
 ## `<u>` tag 
 
@@ -115,7 +115,7 @@ input , meta ,br, img,etc..
 
 ## `<em>` tag 
 
-* this tag is used to make the text intalic .
+* this tag is used to make the text italic format.
   
 ## `<mark>` tag 
 
