@@ -2,8 +2,8 @@
 # HTML
 
 **what is html**
-* `html` stands fro Hyper text markup language .
-* it wis used to create the structure of the web page .
+* `html` stands for Hyper text markup language .
+* it is used to create the structure of the web page .
 
 **why it is called mark up language ?**
 
