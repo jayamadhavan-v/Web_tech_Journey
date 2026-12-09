@@ -146,29 +146,29 @@ input , meta ,br, img,etc..
 
 ## heading  tag   
 
-* heading tag used to provide the headlne is our web page .
-* we have total 6 headung tag . (h1 to h6) .
+* heading tag used to provide the headline in the  web page .
+* in this ,we have total 6 heading tag . (h1 to h6) .
 * h1 having the largest size and h6 having the smallest size .
 
 ## paragraph tag.
 
 * this tag is defined by `<p>`.
-* it is used to write any text content content in html .
-* the size of the this tag .
+* it is used to write any text content in html .
+* the size of the `<p>` is 16 px .
 
 ## element 
 
 * element are the combination of tag and content .
 
 ````html
-    <tagname > hi guys </ tagname >
+    <tagname > hi guys </tagname >
 ````
 * In html there 3 types of element 
-````
-    1.block level element
-    2.inline level element
-    3.inline block element 
-````
+
+    1. block element
+    2. inline  element
+    3. inline block element 
+
 
 ## Inline level element 
 
