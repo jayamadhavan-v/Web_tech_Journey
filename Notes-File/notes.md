@@ -10,7 +10,7 @@
 * html is not programming language because here we are not writing any logics.
 * here we are creating structure of the web pages .
 
-**what is the Hyber text ?**
+**what is the Hyper text ?**
 
 * any text that contains link of the any other web pages is called as hyper text .
 
@@ -41,7 +41,7 @@
 
 ## `<title>` tag 
 * it is used to provide the name of the document or page for  the webpage .
-* In broswer ,this name will be displayed in the tub .
+* In browser ,this name will be displayed in the tub .
 
 ````html
     <title>Document_name </title>
@@ -67,30 +67,30 @@
 * there are 2 types tags.
 ````
     1.paired tags
-    2.unparied or self closing tag
+    2.unpaired or self closing tag
 ````
 
 ## paired tag 
 
 * here we are have both opening and closing tag .
 ````html
-    <tagname >.........</tagname>
+    <tagName >.........</tagName>
 
 ````
  *example :*
   h1,p,body etc...
 
-## upaired tags 
+## unpaired tags 
 * these tags have only the opening tag ,these is no closing tag .
 
 ````html
-    <tagname/>
+    <tagName/>
 
 ````
 *example :* 
 input , meta ,br, img,etc..
 
-## formating tags 
+## formatting tags 
 * these tags are used to change the format or appearances of the text .
 
 ## `<b>` tag 
@@ -195,40 +195,40 @@ heading tag h1 to h6 ,p ,ect...
 *example :_*
 button,input,audio,video ,etc...
 
-## Attritudes 
+## Attributes 
 
-* attributes are used to provide the addtional or extra information to the tag .
+* attributes are used to provide the additional or extra information to the tag .
 
-* we should write the attritudes in the opening tag .
+* we should write the attributes in the opening tag .
 
 *syntax*
 
-    <tagname attritudeName = "value "></tagname>
+    <tagName attribute_Name = "value "></tagName>
 
 ## `<img>` tag 
 
 * this tag is used to add image in our web page .
 * it is a inline block level element
 
-**attritudes**
+**attributes**
 
 *1.src*
-* this is used to give the path od thee image .
+* this is used to give the path of the image .
 
 
 *2.alt* 
-* this is used to provide the alterate message .
+* this is used to provide the alternate message .
 * if the image is not loading that time this message will be displayed .
 
 *height and width*
-* these attritudes are used to resiz the image .
+* these attributes are used to resize the image .
 
 ## `<marquee>` tag
 
 * this tag is used  to scroll the content on the webpage in any direction .
-* by default the conent will scroll from right to left .
+* by default the content will scroll from right to left .
 
-**attritudes**
+**attributes**
 
 *1.direction*
 * it is used to define the direction of the scrolling 
@@ -236,28 +236,28 @@ button,input,audio,video ,etc...
 
 *2.scrollamount* 
 * this is used increase decrease the speed  .
-* by deafualt value is `b` .
+* by default value is `b` .
 
 *3.behaviour*
-* here we caan give the value as scroll alternate and slide  .
+* here we can give the value as scroll alternate and slide  .
 
 *4.loop*
 * by using this we can define how many times the content should scroll .
 
 *height and width*
-* these attritudes are used to resiz the image .
+* these attributes are used to resize the image .
 
 
 
-## list tag in  html 
+## List tag in  html 
 
-* it is the process of grouping the related element together .
+* list tag is used to group the related element together .
 
-* In Html we have the 3 types of List .
+* In HTML we have the 3 types of List .
 
-**1.ordered List**
-**2.Unordered List**
-**3.description List**
+  1. **ordered List**
+  2. **Unordered List**
+  3. **description List**
 
 ### Ordered List
  

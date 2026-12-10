@@ -182,8 +182,4 @@ console.log("it is used to combine the nested into single array ");
 
 console.log(_nestedArr.flat(3));
 
-
-
-
-
 console.log("\n\t\t\t end here");
