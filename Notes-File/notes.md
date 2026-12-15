@@ -244,7 +244,7 @@ button,input,audio,video ,etc...
 *4.loop*
 * by using this we can define how many times the content should scroll .
 
-*height and width*
+*5.height and width*
 * these attributes are used to resize the image .
 
 
@@ -352,7 +352,7 @@ HTML
 
 * Anchor tag is by `<a></a>` .
 * It is used to navigate from one page to another page  or in the same page from one section  to another section .
-* it iss *inline-block level*element .
+* it is *inline-block level* element .
   
 ## attitudes  
 
@@ -378,7 +378,7 @@ HTML
 
 ## what is `<br>` tag
 
-* this tag is ude to breal line , so that content will display in the nextLine.
+* this tag is used to break line , so that content will display in the nextLine.
 
 ## what is `<hr>`tag 
 
@@ -392,18 +392,18 @@ HTML
 ```
 
 ## `<iframe> ` tag : 
-* it is used to some other page in our current page .
-* `<iframe>` tag is **inline bloack level element**.
+* it is used to add  some other page in our current page .
+* `<iframe>` tag is **inline block level element**.
 * we can add youtube video , google maps  by using this tag .
 
-**Notes**
+**Note**
 * for the adding youtube video add map we should the use `embed link`
 
-## attridute
+### attribute
 
 **src**
 
-* it is used to pr0vide the path for iframe
+* it is used to provide the path for iframe
 
 **frameborder**
 * this is used to provide  the outline `|` border around the content .
@@ -417,7 +417,7 @@ HTML
 
 * it is used to add the any audio file in our web page .
 
-### Attridutes 
+### Attributes 
 
 **src**
 
@@ -425,27 +425,27 @@ HTML
 
 **controls**
 
-* without this attridutes audio will not visible on the webpage .
-* if we provide the attridutes, audio ui  will display on the webpage and we can play / pause / skip the audio 
+* without this attributes audio will not visible on the webpage .
+* if we provide the attributes, audio ui  will display on the webpage and we can play / pause / skip the audio 
 
 **loop**
 * it helps to the audio to play repeatedly 
   
-**autoplay**
-* if we provide this attritudes our audio will start playing the whenever our web page will reload .
+**autoPlay**
+* if we provide this attribudes our audio will start playing the whenever our web page will reload .
 
 **muted**
-* it will make the audio muted by default untill we ummuted it .
+* it will make the audio muted by default until we umMuted it .
 
 ```html
-    <audio src="./audio/sampleAudio.mp3" controls loop autoplay muted></audio>
+    <audio src="./audio/sampleAudio.mp3" controls loop autoPlay muted></audio>
 ```
 
 ## `<video>` tag 
 
 * this is used to add or display the video in our webpage .
   
-### Attidutes 
+### Attributes 
 
 **src**
 
@@ -453,17 +453,17 @@ HTML
 
 **controls**
 
-* without this attridutes audio will not visible on the webpage .
-* if we provide the attridutes, audio ui  will display on the webpage and we can play / pause / skip the audio 
+* without this attributes audio will not visible on the webpage .
+* if we provide the attributes, audio ui  will display on the webpage and we can play / pause / skip the audio 
 
 **loop**
 * it helps to the audio to play repeatedly 
   
-**autoplay**
-* if we provide this attritudes our audio will start playing the whenever our web page will reload .
+**autoPlay**
+* if we provide this attributes our audio will start playing the whenever our web page will reload .
 
 **muted**
-* it will make the audio muted by default untill we ummuted it .
+* it will make the audio muted by default until we umMuted it .
 
 **Height and width**
 * it used to resize the video .
@@ -482,7 +482,7 @@ HTML
 * inside the rows we have to give data ,for that we can use the `<th> </th>` and `<td> </td>` tag .
 * to provide the title of ther table we can use the caption `<caption>` tag.
 
-### attridutes 
+### attributes 
 
 **border**
 * used to provide the outline to the table .
@@ -494,13 +494,13 @@ HTML
 **cellpadding**
 * used to provide the space inside the cells between the content and border.
 
-### attritudes of td and th tag 
+### attributes of td and th tag 
 
-**rowspans**
+**rowSpans**
 
 * its is used to combine two or more than two two rows .
 
-**colspans**
+**colSpans**
 
 * its is used to combine two or more than two two columns .
 

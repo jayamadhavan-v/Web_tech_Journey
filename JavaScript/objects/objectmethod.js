@@ -118,7 +118,7 @@ console.log("it is used to check the object whether is frozen or not amd it retu
 console.log(Object.isFrozen());
 
 
-console.log("\nobject.seal()\n");
+console.log("\n6.object.seal()\n");
 
 console.log("it wont allow to add or delete but it will allow to update the value in the object\n");
 
@@ -132,11 +132,38 @@ _laptop.brand = "hp";  //  we can update
 
 console.log(_laptop);
 
-console.log("\nobject.isSealed()\n");
+console.log("\n7.object.isSealed()\n");
 
 console.log("it used to check whether the object is sealed or not ");
 
 console.log(Object.isSealed(_laptop));
 
+console.log("\n8.object.assign(obj1,obj2)\n");
+
+console.log("it id used to combine two or more object together into one object .\n ")
+
+let user = {
+  _name  : "smith",
+  uid : 101
+}
+
+let address = {
+  city : "chennai ",
+  pinCode  : 600026
+}
+
+let userInfo = Object.assign(user,address,_laptop);
+
+console.log(userInfo);
+console.log( Object.assign({},user,address,_laptop));
+
+
+console.log("\n9.hasOwnProperty('')\n");
+
+console.log("it is used to check whether it is contain property or not ? ")
+
+console.log(user.hasOwnProperty("_name"));
+
 console.log("\n\t\tended here ");
+
 
